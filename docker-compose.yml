@@ -1,0 +1,67 @@
+
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    container_name: smart_mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto:/mosquitto/config
+    restart: unless-stopped
+
+  devices:
+    build: ./devices
+    container_name: smart_devices
+    command: python sensor.py
+    environment:
+      - MQTT_PASSWORD=${MQTT_PASSWORD}
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  actuator:
+    build: ./devices
+    container_name: smart_actuator
+    command: python actuator.py
+    environment:
+      - MQTT_PASSWORD=${MQTT_PASSWORD}
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  controller:
+    build: ./devices
+    container_name: smart_controller
+    command: python controller.py
+    environment:
+      - MQTT_PASSWORD=${MQTT_PASSWORD}
+    depends_on:
+      - mosquitto
+    restart: unless-stopped
+
+  mysql:
+    image: mysql:8
+    container_name: smart_mysql
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD}
+      - MYSQL_DATABASE=smart_env
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    restart: unless-stopped
+
+  nodered:
+    image: nodered/node-red:latest
+    container_name: smart_nodered
+    ports:
+      - "1880:1880"
+    volumes:
+      - ./dashboard:/data
+    depends_on:
+      - mosquitto
+      - mysql
+    restart: unless-stopped
+
+volumes:
+  mysql_data:

@@ -1,0 +1,16 @@
+﻿.env
+mosquitto/password.txt
+dashboard/flows_cred.json
+dashboard/.config*.json
+dashboard/node_modules/
+dashboard/.npm/
+dashboard/*.backup
+dashboard/lib/
+__pycache__/
+Smart_Environment_Final/
+dashboard/flows.backup.json
+dashboard/flows.recovery.json
+dashboard/flows_before_fix.json
+dashboard/flows_current_backup.json
+dashboard/settings.js
+dashboard/settings.js

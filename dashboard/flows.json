@@ -1,0 +1,1862 @@
+[
+    {
+        "id": "36b8d6bd1b080c47",
+        "type": "tab",
+        "label": "Flux 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "4e50a22afa0d1c89",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "a16c42c357b6076b",
+            "6f86ce661288bf11",
+            "7529b2f784d268ff",
+            "e4d9b952b9ea1d82",
+            "feee6b121427f29d",
+            "1908d2da76dd15d5",
+            "f5e44dbbd866f6b4"
+        ],
+        "x": -26,
+        "y": 119,
+        "w": 752,
+        "h": 302
+    },
+    {
+        "id": "6e822424a9ff8de5",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "536b7f4e9201e53e",
+            "86bcce2706158dff",
+            "18ee6a685eca875c",
+            "df7d81640227aa47"
+        ],
+        "x": 1454,
+        "y": 339,
+        "w": 652,
+        "h": 182
+    },
+    {
+        "id": "43d702326db8f39a",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "6b2c9a99cc7c43d0",
+            "67250f136e17eef5",
+            "cac1a40667137aa3",
+            "995051482b2ced06"
+        ],
+        "x": 1454,
+        "y": 119,
+        "w": 652,
+        "h": 202
+    },
+    {
+        "id": "193ce01f63e0731a",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "68e13e5fef565a5a",
+            "00fe8885bff30d15",
+            "86feccb138a40825"
+        ],
+        "x": 834,
+        "y": 39,
+        "w": 552,
+        "h": 142
+    },
+    {
+        "id": "a633e5807f9dd3b7",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "af4eebd423049810",
+            "1705b09536437286",
+            "0fd13c1d40441088",
+            "8afd71c1003ba8da",
+            "2b8974b2208116e2",
+            "87e5aacb54b56b83",
+            "b35f88615721de40"
+        ],
+        "x": -6,
+        "y": 899,
+        "w": 1472,
+        "h": 182
+    },
+    {
+        "id": "4415db5d6be6013e",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "7ea269e7dae071e6",
+            "a2e03df165e9f83a",
+            "7f8807a6d920e86e",
+            "88efd4e03af8628a",
+            "b2d6b3187511e961",
+            "cd255348b779ce06",
+            "b620a85b21fa4cc7"
+        ],
+        "x": 74,
+        "y": 1119,
+        "w": 892,
+        "h": 282
+    },
+    {
+        "id": "a3451935049f2bc6",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "656d1512f0f410a6",
+            "8befd913f917f097",
+            "5efbbc7bb7a0b162",
+            "d5747d4254fc51bf"
+        ],
+        "x": 34,
+        "y": 619,
+        "w": 1072,
+        "h": 82
+    },
+    {
+        "id": "fb431c512ff5190e",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "5d3e407b688a5d42",
+            "82b9cd12989ea0e0",
+            "0592dd8c452e67e9",
+            "c3357d79869b8f91",
+            "ac49a38e23ea3862"
+        ],
+        "x": -46,
+        "y": 459,
+        "w": 1492,
+        "h": 122
+    },
+    {
+        "id": "c18e9a643a6b78de",
+        "type": "group",
+        "z": "36b8d6bd1b080c47",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#767676"
+        },
+        "nodes": [
+            "e3a1848275d9b761",
+            "fef2769c181e80d5",
+            "676b3a81b2ee9622",
+            "3d4498d2b72165a1",
+            "139dbe302c092e0c"
+        ],
+        "x": 14,
+        "y": 719,
+        "w": 1332,
+        "h": 142
+    },
+    {
+        "id": "92c3e9a7fbcdd3c3",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "mosquitto",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "a9115c5a775ccb52",
+        "type": "ui-base",
+        "name": "My Dashboard",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": false,
+        "headerContent": "page",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "b59b5f1d816eaf15",
+        "type": "ui-theme",
+        "name": "Default Theme",
+        "colors": {
+            "surface": "#18191b",
+            "primary": "#0d74ce",
+            "bgPage": "#111113",
+            "groupBg": "#212225",
+            "groupOutline": "#363a3f"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "e80bc7017c9ee018",
+        "type": "ui-page",
+        "name": "Smart Environment",
+        "ui": "a9115c5a775ccb52",
+        "path": "/page1",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b59b5f1d816eaf15",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 1,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "4a58ac8a27deab57",
+        "type": "ui-group",
+        "name": "État des salles",
+        "page": "e80bc7017c9ee018",
+        "width": "6",
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "05a01ddc6bc9dfc4",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "mysql",
+        "port": "3306",
+        "db": "smart_env",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "52166a8c13c3c0cf",
+        "type": "ui-group",
+        "name": "Group Name",
+        "page": "",
+        "width": 6,
+        "height": 1,
+        "order": -1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "56f24494eb0e244f",
+        "type": "ui-group",
+        "name": "Historique des mesures",
+        "page": "e80bc7017c9ee018",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "80896beb6be30575",
+        "type": "ui-group",
+        "name": "Historique des mesures",
+        "page": "",
+        "width": 6,
+        "height": 1,
+        "order": -1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "4cd5fae467fdbd5f",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "3859b01ec0d2059f",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "mysql",
+        "port": "3306",
+        "db": "smart_env",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "d596370c4de8379c",
+        "type": "ui-group",
+        "name": "Group 5",
+        "page": "",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "ac4d17a7f911a810",
+        "type": "ui-group",
+        "name": "Historique des alertes",
+        "page": "e80bc7017c9ee018",
+        "width": 6,
+        "height": 1,
+        "order": 3,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "d14b9d699e9025a3",
+        "type": "ui-spacer",
+        "group": "80896beb6be30575",
+        "name": "spacer",
+        "tooltip": "",
+        "order": 2,
+        "width": 1,
+        "height": 1,
+        "className": ""
+    },
+    {
+        "id": "2c292f3be918a561",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "mysql",
+        "port": "3306",
+        "db": "",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "8268fa41c5ea09e1",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "mysql",
+        "port": "3306",
+        "db": "",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "d593c8c950e930f9",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "mysql",
+        "port": "3306",
+        "db": "smart_env",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "05d07838edeadb7f",
+        "type": "ui-theme",
+        "name": "Theme 2",
+        "colors": {
+            "surface": "#fcfcfd",
+            "primary": "#0d74ce",
+            "bgPage": "#f9f9fb",
+            "groupBg": "#ffffff",
+            "groupOutline": "#d9d9e0"
+        },
+        "sizes": {
+            "density": "default",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "b8b41e95cc3f94ff",
+        "type": "ui-page",
+        "name": "Statistiques",
+        "ui": "a9115c5a775ccb52",
+        "path": "/page2",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "b59b5f1d816eaf15",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            }
+        ],
+        "tabs": [],
+        "untabbedGroups": "tabs",
+        "order": 2,
+        "className": "",
+        "visible": "true",
+        "disabled": "false"
+    },
+    {
+        "id": "a3a71ae8b362df65",
+        "type": "ui-group",
+        "name": "Comparaison des salles",
+        "page": "b8b41e95cc3f94ff",
+        "width": 6,
+        "height": 1,
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "3c3c97846ccef598",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "mysql",
+        "port": "3306",
+        "db": "smart_env",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "0d34b9d77a7ab086",
+        "type": "ui-group",
+        "name": "Réglage des seuils",
+        "page": "b8b41e95cc3f94ff",
+        "width": 6,
+        "height": 1,
+        "order": 2,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default",
+        "keepLoaded": false,
+        "tab": ""
+    },
+    {
+        "id": "a85e7f5274ddd306",
+        "type": "MySQLdatabase",
+        "name": "",
+        "host": "127.0.0.1",
+        "port": "3306",
+        "db": "",
+        "tz": "",
+        "charset": "UTF8"
+    },
+    {
+        "id": "a16c42c357b6076b",
+        "type": "mqtt in",
+        "z": "36b8d6bd1b080c47",
+        "g": "4e50a22afa0d1c89",
+        "name": "Mesures des salles",
+        "topic": "smart_environment/+/sensors",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "92c3e9a7fbcdd3c3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 90,
+        "y": 240,
+        "wires": [
+            [
+                "e4d9b952b9ea1d82"
+            ]
+        ]
+    },
+    {
+        "id": "6f86ce661288bf11",
+        "type": "debug",
+        "z": "36b8d6bd1b080c47",
+        "g": "4e50a22afa0d1c89",
+        "name": "Resultat salle",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 600,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "7529b2f784d268ff",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "4e50a22afa0d1c89",
+        "name": "Etat de la salle",
+        "func": "\nlet p = msg.payload;\nlet room = msg.topic.split(\"/\")[1];\n\nlet seuilAttention = flow.get(\"seuil_attention\") || 800;\nlet seuilCritique = flow.get(\"seuil_critique\") || 1000;\n\nlet state = \"normal\";\n\nif (p.co2 > seuilCritique) {\n    state = \"critique\";\n} else if (p.co2 >= seuilAttention) {\n    state = \"attention\";\n}\n\nmsg.payload = {\n    room: room,\n    temperature: p.temperature,\n    humidity: p.humidity,\n    co2: p.co2,\n    occupation: p.occupation,\n    exposition: p.exposition,\n    state: state,\n    ventilation: state === \"normal\" ? \"OFF\" : \"ON\",\n    time: new Date().toISOString()\n};\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 240,
+        "wires": [
+            [
+                "6f86ce661288bf11",
+                "df7d81640227aa47",
+                "ac49a38e23ea3862",
+                "6b2c9a99cc7c43d0",
+                "68e13e5fef565a5a"
+            ]
+        ]
+    },
+    {
+        "id": "536b7f4e9201e53e",
+        "type": "ui-template",
+        "z": "36b8d6bd1b080c47",
+        "g": "6e822424a9ff8de5",
+        "group": "4a58ac8a27deab57",
+        "page": "",
+        "ui": "",
+        "name": "Interface salle 1",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "\n<template>\n  <div v-if=\"msg?.payload?.room === 'salle1'\" class=\"card\">\n    <h3>Salle 1</h3>\n    <div class=\"top\">\n      <span class=\"sub\">Supervision en direct</span>\n      <span class=\"badge\" :class=\"msg.payload.state\">{{ msg.payload.state }}</span>\n    </div>\n\n    <div class=\"gauges\">\n      <div class=\"g\" v-for=\"item in [\n        {name:'Température', value:msg.payload.temperature, unit:'°C', max:50, color:'#f87171'},\n        {name:'Humidité', value:msg.payload.humidity, unit:'%', max:100, color:'#60a5fa'},\n        {name:'CO₂', value:msg.payload.co2, unit:'ppm', max:2000, color:'#34d399'}\n      ]\" :key=\"item.name\">\n        <svg viewBox=\"0 0 100 62\">\n          <path d=\"M10 52 A40 40 0 0 1 90 52\" pathLength=\"100\" fill=\"none\" stroke=\"#334155\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n          <path d=\"M10 52 A40 40 0 0 1 90 52\" pathLength=\"100\" fill=\"none\" stroke-width=\"8\" stroke-linecap=\"round\" :stroke=\"item.color\" :stroke-dasharray=\"`${Math.min(item.value/item.max*100,100)} 100`\"/>\n          <text x=\"50\" y=\"42\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">{{ item.value }}</text>\n          <text x=\"50\" y=\"56\" text-anchor=\"middle\" font-size=\"9\" fill=\"currentColor\">{{ item.unit }}</text>\n        </svg>\n        <p>{{ item.name }}</p>\n      </div>\n    </div>\n\n    <div class=\"fan\">\n      <span>Ventilateur</span>\n      <strong :class=\"msg.payload.ventilation\">{{ msg.payload.ventilation }}</strong>\n    </div>\n  </div>\n</template>\n\n<style>\n.card { padding:12px 16px; max-width:520px; }\n.card h3 { margin:0 0 8px; }\n.top { display:flex; justify-content:space-between; margin-bottom:8px; }\n.sub { opacity:.7; font-size:13px; }\n.badge { font-weight:bold; font-size:13px; text-transform:capitalize; }\n.badge.normal { color:#22c55e; }\n.badge.attention { color:#f59e0b; }\n.badge.critique { color:#ef4444; }\n.gauges { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }\n.g svg { width:100%; }\n.g p { margin:0; text-align:center; font-size:12px; opacity:.8; }\n.fan { display:flex; justify-content:space-between; margin-top:10px; padding-top:8px; border-top:1px solid #33415566; }\n.fan .ON { color:#22c55e; }\n.fan .OFF { color:#94a3b8; }\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1960,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "86bcce2706158dff",
+        "type": "ui-template",
+        "z": "36b8d6bd1b080c47",
+        "g": "6e822424a9ff8de5",
+        "group": "4a58ac8a27deab57",
+        "page": "",
+        "ui": "",
+        "name": "Interface salle 2",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "\n<template>\n  <div v-if=\"msg?.payload?.room === 'salle2'\" class=\"card\">\n    <h3>Salle 2</h3>\n    <div class=\"top\">\n      <span class=\"sub\">Supervision en direct</span>\n      <span class=\"badge\" :class=\"msg.payload.state\">{{ msg.payload.state }}</span>\n    </div>\n\n    <div class=\"gauges\">\n      <div class=\"g\" v-for=\"item in [\n        {name:'Température', value:msg.payload.temperature, unit:'°C', max:50, color:'#f87171'},\n        {name:'Humidité', value:msg.payload.humidity, unit:'%', max:100, color:'#60a5fa'},\n        {name:'CO₂', value:msg.payload.co2, unit:'ppm', max:2000, color:'#34d399'}\n      ]\" :key=\"item.name\">\n        <svg viewBox=\"0 0 100 62\">\n          <path d=\"M10 52 A40 40 0 0 1 90 52\" pathLength=\"100\" fill=\"none\" stroke=\"#334155\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n          <path d=\"M10 52 A40 40 0 0 1 90 52\" pathLength=\"100\" fill=\"none\" stroke-width=\"8\" stroke-linecap=\"round\" :stroke=\"item.color\" :stroke-dasharray=\"`${Math.min(item.value/item.max*100,100)} 100`\"/>\n          <text x=\"50\" y=\"42\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">{{ item.value }}</text>\n          <text x=\"50\" y=\"56\" text-anchor=\"middle\" font-size=\"9\" fill=\"currentColor\">{{ item.unit }}</text>\n        </svg>\n        <p>{{ item.name }}</p>\n      </div>\n    </div>\n\n    <div class=\"fan\">\n      <span>Ventilateur</span>\n      <strong :class=\"msg.payload.ventilation\">{{ msg.payload.ventilation }}</strong>\n    </div>\n  </div>\n</template>\n\n<style>\n.card { padding:12px 16px; max-width:520px; }\n.card h3 { margin:0 0 8px; }\n.top { display:flex; justify-content:space-between; margin-bottom:8px; }\n.sub { opacity:.7; font-size:13px; }\n.badge { font-weight:bold; font-size:13px; text-transform:capitalize; }\n.badge.normal { color:#22c55e; }\n.badge.attention { color:#f59e0b; }\n.badge.critique { color:#ef4444; }\n.gauges { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }\n.g svg { width:100%; }\n.g p { margin:0; text-align:center; font-size:12px; opacity:.8; }\n.fan { display:flex; justify-content:space-between; margin-top:10px; padding-top:8px; border-top:1px solid #33415566; }\n.fan .ON { color:#22c55e; }\n.fan .OFF { color:#94a3b8; }\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1980,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "18ee6a685eca875c",
+        "type": "ui-template",
+        "z": "36b8d6bd1b080c47",
+        "g": "6e822424a9ff8de5",
+        "group": "4a58ac8a27deab57",
+        "page": "",
+        "ui": "",
+        "name": "Interface salle 3",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "\n<template>\n  <div v-if=\"msg?.payload?.room === 'salle3'\" class=\"card\">\n    <h3>Salle 3</h3>\n    <div class=\"top\">\n      <span class=\"sub\">Supervision en direct</span>\n      <span class=\"badge\" :class=\"msg.payload.state\">{{ msg.payload.state }}</span>\n    </div>\n\n    <div class=\"gauges\">\n      <div class=\"g\" v-for=\"item in [\n        {name:'Température', value:msg.payload.temperature, unit:'°C', max:50, color:'#f87171'},\n        {name:'Humidité', value:msg.payload.humidity, unit:'%', max:100, color:'#60a5fa'},\n        {name:'CO₂', value:msg.payload.co2, unit:'ppm', max:2000, color:'#34d399'}\n      ]\" :key=\"item.name\">\n        <svg viewBox=\"0 0 100 62\">\n          <path d=\"M10 52 A40 40 0 0 1 90 52\" pathLength=\"100\" fill=\"none\" stroke=\"#334155\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n          <path d=\"M10 52 A40 40 0 0 1 90 52\" pathLength=\"100\" fill=\"none\" stroke-width=\"8\" stroke-linecap=\"round\" :stroke=\"item.color\" :stroke-dasharray=\"`${Math.min(item.value/item.max*100,100)} 100`\"/>\n          <text x=\"50\" y=\"42\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"bold\" fill=\"currentColor\">{{ item.value }}</text>\n          <text x=\"50\" y=\"56\" text-anchor=\"middle\" font-size=\"9\" fill=\"currentColor\">{{ item.unit }}</text>\n        </svg>\n        <p>{{ item.name }}</p>\n      </div>\n    </div>\n\n    <div class=\"fan\">\n      <span>Ventilateur</span>\n      <strong :class=\"msg.payload.ventilation\">{{ msg.payload.ventilation }}</strong>\n    </div>\n  </div>\n</template>\n\n<style>\n.card { padding:12px 16px; max-width:520px; }\n.card h3 { margin:0 0 8px; }\n.top { display:flex; justify-content:space-between; margin-bottom:8px; }\n.sub { opacity:.7; font-size:13px; }\n.badge { font-weight:bold; font-size:13px; text-transform:capitalize; }\n.badge.normal { color:#22c55e; }\n.badge.attention { color:#f59e0b; }\n.badge.critique { color:#ef4444; }\n.gauges { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }\n.g svg { width:100%; }\n.g p { margin:0; text-align:center; font-size:12px; opacity:.8; }\n.fan { display:flex; justify-content:space-between; margin-top:10px; padding-top:8px; border-top:1px solid #33415566; }\n.fan .ON { color:#22c55e; }\n.fan .OFF { color:#94a3b8; }\n</style>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 2000,
+        "y": 480,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "df7d81640227aa47",
+        "type": "switch",
+        "z": "36b8d6bd1b080c47",
+        "g": "6e822424a9ff8de5",
+        "name": "Séparation des salles",
+        "property": "payload.room",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "salle1",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "salle2",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "salle3",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 3,
+        "x": 1580,
+        "y": 420,
+        "wires": [
+            [
+                "536b7f4e9201e53e"
+            ],
+            [
+                "86bcce2706158dff"
+            ],
+            [
+                "18ee6a685eca875c"
+            ]
+        ]
+    },
+    {
+        "id": "5d3e407b688a5d42",
+        "type": "mysql",
+        "z": "36b8d6bd1b080c47",
+        "g": "fb431c512ff5190e",
+        "mydb": "3859b01ec0d2059f",
+        "name": "",
+        "x": 1090,
+        "y": 540,
+        "wires": [
+            [
+                "0592dd8c452e67e9"
+            ]
+        ]
+    },
+    {
+        "id": "82b9cd12989ea0e0",
+        "type": "inject",
+        "z": "36b8d6bd1b080c47",
+        "g": "fb431c512ff5190e",
+        "name": "Initialisation BBD",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 80,
+        "y": 540,
+        "wires": [
+            [
+                "c3357d79869b8f91"
+            ]
+        ]
+    },
+    {
+        "id": "0592dd8c452e67e9",
+        "type": "debug",
+        "z": "36b8d6bd1b080c47",
+        "g": "fb431c512ff5190e",
+        "name": "debug 2",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1340,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "c3357d79869b8f91",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "fb431c512ff5190e",
+        "name": "Creation des tables",
+        "func": "node.send({\n    topic: \"CREATE TABLE IF NOT EXISTS measures (id INT AUTO_INCREMENT PRIMARY KEY, room VARCHAR(10), temperature FLOAT, humidity FLOAT, co2 INT, state VARCHAR(15), ventilation VARCHAR(5), created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)\"\n});\n\nnode.send({\n    topic: \"CREATE TABLE IF NOT EXISTS alerts (id INT AUTO_INCREMENT PRIMARY KEY, room VARCHAR(10), temperature FLOAT, humidity FLOAT, co2 INT, level VARCHAR(15), created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)\"\n});\n\nnode.send({\n    topic: \"CREATE TABLE IF NOT EXISTS ventilator_states (id INT AUTO_INCREMENT PRIMARY KEY, room VARCHAR(10), fan VARCHAR(5), created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP)\"\n});\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 490,
+        "y": 540,
+        "wires": [
+            [
+                "5d3e407b688a5d42"
+            ]
+        ]
+    },
+    {
+        "id": "ac49a38e23ea3862",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "fb431c512ff5190e",
+        "name": "Insertion mesures et alertes",
+        "func": "let p = msg.payload;\n\nnode.send({\n    topic: \"INSERT INTO measures (room, temperature, humidity, co2, state, ventilation) VALUES (?, ?, ?, ?, ?, ?)\",\n    payload: [p.room, p.temperature, p.humidity, p.co2, p.state, p.ventilation]\n});\n\nif (p.state !== \"normal\") {\n    node.send({\n        topic: \"INSERT INTO alerts (room, temperature, humidity, co2, level) VALUES (?, ?, ?, ?, ?)\",\n        payload: [p.room, p.temperature, p.humidity, p.co2, p.state]\n    });\n}\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 820,
+        "y": 500,
+        "wires": [
+            [
+                "5d3e407b688a5d42"
+            ]
+        ]
+    },
+    {
+        "id": "6b2c9a99cc7c43d0",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "43d702326db8f39a",
+        "name": "Preparation graphiques",
+        "func": "\nlet salle = msg.payload.room;\n\nreturn [\n    { topic: salle, payload: msg.payload.co2 },\n    { topic: salle, payload: msg.payload.temperature },\n    { topic: salle, payload: msg.payload.humidity }\n];\n",
+        "outputs": 3,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1590,
+        "y": 220,
+        "wires": [
+            [
+                "67250f136e17eef5"
+            ],
+            [
+                "cac1a40667137aa3"
+            ],
+            [
+                "995051482b2ced06"
+            ]
+        ]
+    },
+    {
+        "id": "67250f136e17eef5",
+        "type": "ui-chart",
+        "z": "36b8d6bd1b080c47",
+        "g": "43d702326db8f39a",
+        "group": "56f24494eb0e244f",
+        "name": "Graphique CO2",
+        "label": "Evolution du CO2 (ppm)",
+        "order": 1,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "600",
+        "ymax": "1600",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "false",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": "5",
+        "removeOlderUnit": "60",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#ffffff"
+        ],
+        "textColorDefault": false,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "12",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 1960,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "cac1a40667137aa3",
+        "type": "ui-chart",
+        "z": "36b8d6bd1b080c47",
+        "g": "43d702326db8f39a",
+        "group": "56f24494eb0e244f",
+        "name": "Graphique Temperature",
+        "label": "Evolution de la température (°C)",
+        "order": 2,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "100",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "false",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": "5",
+        "removeOlderUnit": "60",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "12",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 1970,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "995051482b2ced06",
+        "type": "ui-chart",
+        "z": "36b8d6bd1b080c47",
+        "g": "43d702326db8f39a",
+        "group": "56f24494eb0e244f",
+        "name": "Graphique Humidite",
+        "label": "Evolution de l'humidité (%)",
+        "order": 3,
+        "chartType": "line",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "100",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "false",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": "5",
+        "removeOlderUnit": "60",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "12",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 1980,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "656d1512f0f410a6",
+        "type": "inject",
+        "z": "36b8d6bd1b080c47",
+        "g": "a3451935049f2bc6",
+        "name": "Actualisation alertes",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 180,
+        "y": 660,
+        "wires": [
+            [
+                "8befd913f917f097"
+            ]
+        ]
+    },
+    {
+        "id": "8befd913f917f097",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "a3451935049f2bc6",
+        "name": "Lire alertes",
+        "func": "return {\n    topic: \"SELECT room, temperature, humidity, co2, level, DATE_FORMAT(created_at, '%d/%m/%Y %H:%i:%s') AS dt FROM alerts ORDER BY id DESC LIMIT 20\"\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 660,
+        "wires": [
+            [
+                "5efbbc7bb7a0b162"
+            ]
+        ]
+    },
+    {
+        "id": "5efbbc7bb7a0b162",
+        "type": "mysql",
+        "z": "36b8d6bd1b080c47",
+        "g": "a3451935049f2bc6",
+        "mydb": "3859b01ec0d2059f",
+        "name": "Lecture alertes",
+        "x": 700,
+        "y": 660,
+        "wires": [
+            [
+                "d5747d4254fc51bf"
+            ]
+        ]
+    },
+    {
+        "id": "d5747d4254fc51bf",
+        "type": "ui-template",
+        "z": "36b8d6bd1b080c47",
+        "g": "a3451935049f2bc6",
+        "group": "ac4d17a7f911a810",
+        "page": "",
+        "ui": "",
+        "name": "Table alertes",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n  <div class=\"alerts\">\n    <h3>⚠ Historique des alertes</h3>\n    <p class=\"sub\">Les 20 dernières alertes enregistrées</p>\n    <table v-if=\"Array.isArray(msg?.payload)\">\n      <thead>\n        <tr>\n          <th>Date et heure</th>\n          <th>Salle</th>\n          <th>Température</th>\n          <th>Humidité</th>\n          <th>CO₂</th>\n          <th>Niveau</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr v-for=\"(a, i) in msg.payload\" :key=\"i\">\n          <td>{{ a.dt }}</td>\n          <td>{{ a.room.replace('room', 'Salle ') }}</td>\n          <td>{{ a.temperature }} °C</td>\n          <td>{{ a.humidity }} %</td>\n          <td>{{ a.co2 }} ppm</td>\n          <td><span class=\"lvl\" :class=\"a.level\">{{ a.level }}</span></td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</template>\n\n<style>\n.alerts { padding:12px; width:100%; }\n.alerts h3 { margin:0; color:#f59e0b; }\n.alerts .sub { margin:4px 0 12px; opacity:.7; font-size:13px; }\n.alerts table { width:100%; border-collapse:collapse; font-size:13px; }\n.alerts th { text-align:left; padding:8px; border-bottom:2px solid #64748b66; }\n.alerts td { padding:8px; border-bottom:1px solid #64748b33; }\n.lvl { padding:3px 10px; border-radius:6px; font-weight:bold; text-transform:capitalize; }\n.lvl.attention { background:#f59e0b33; color:#f59e0b; }\n.lvl.critique { background:#ef444433; color:#ef4444; }\n</style>",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 1010,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e3a1848275d9b761",
+        "type": "mqtt in",
+        "z": "36b8d6bd1b080c47",
+        "g": "c18e9a643a6b78de",
+        "name": "Etats ventilateurs",
+        "topic": "smart_environment/+/actuators/status",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "92c3e9a7fbcdd3c3",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 760,
+        "wires": [
+            [
+                "fef2769c181e80d5",
+                "676b3a81b2ee9622"
+            ]
+        ]
+    },
+    {
+        "id": "fef2769c181e80d5",
+        "type": "debug",
+        "z": "36b8d6bd1b080c47",
+        "g": "c18e9a643a6b78de",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 500,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "676b3a81b2ee9622",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "c18e9a643a6b78de",
+        "name": "Memoriser etat ventilateur",
+        "func": "let p = msg.payload;\n\nif (!p || !p.room || ![\"ON\", \"OFF\"].includes(p.fan)) {\n    return null;\n}\n\nflow.set(\"fan_\" + p.room, p.fan);\n\nmsg.topic = \"INSERT INTO ventilator_states (room, fan) VALUES (?, ?)\";\nmsg.payload = [p.room, p.fan];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 510,
+        "y": 760,
+        "wires": [
+            [
+                "3d4498d2b72165a1"
+            ]
+        ]
+    },
+    {
+        "id": "68e13e5fef565a5a",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "193ce01f63e0731a",
+        "name": "Preparation des commandes",
+        "func": "let room = msg.payload.room;\nlet state = msg.payload.state;\n\nlet wanted = state === \"normal\" ? \"OFF\" : \"ON\";\n\nif (flow.get(\"cmd_\" + room) === wanted) return null;\nflow.set(\"cmd_\" + room, wanted);\n\nreturn {\n    topic: \"smart_environment/\" + room + \"/actuators/command\",\n    payload: { fan: wanted }\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 980,
+        "y": 100,
+        "wires": [
+            [
+                "00fe8885bff30d15",
+                "86feccb138a40825"
+            ]
+        ]
+    },
+    {
+        "id": "00fe8885bff30d15",
+        "type": "mqtt out",
+        "z": "36b8d6bd1b080c47",
+        "g": "193ce01f63e0731a",
+        "name": "Commande ventilateurs",
+        "topic": "",
+        "qos": "1",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "92c3e9a7fbcdd3c3",
+        "x": 1250,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "86feccb138a40825",
+        "type": "debug",
+        "z": "36b8d6bd1b080c47",
+        "g": "193ce01f63e0731a",
+        "name": "Ordres ventilation",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1250,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "e4d9b952b9ea1d82",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "4e50a22afa0d1c89",
+        "name": "Validation des mesures",
+        "func": "let p = msg.payload;\nlet room = msg.topic.split(\"/\")[1];\n\nlet valid =\n    [\"salle1\", \"salle2\", \"salle3\"].includes(room) &&\n    p && typeof p === \"object\" &&\n    Number.isFinite(p.temperature) &&\n    Number.isFinite(p.humidity) &&\n    Number.isFinite(p.co2) &&\n    p.temperature >= -20 && p.temperature <= 80 &&\n    p.humidity >= 0 && p.humidity <= 100 &&\n    p.co2 >= 0 && p.co2 <= 10000;\n\nif (!valid) {\n    node.error(\"Mesures invalides\", msg);\n    return null;\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 390,
+        "y": 240,
+        "wires": [
+            [
+                "7529b2f784d268ff"
+            ]
+        ]
+    },
+    {
+        "id": "feee6b121427f29d",
+        "type": "catch",
+        "z": "36b8d6bd1b080c47",
+        "g": "4e50a22afa0d1c89",
+        "name": "",
+        "scope": [
+            "e4d9b952b9ea1d82"
+        ],
+        "uncaught": false,
+        "x": 180,
+        "y": 380,
+        "wires": [
+            [
+                "1908d2da76dd15d5"
+            ]
+        ]
+    },
+    {
+        "id": "1908d2da76dd15d5",
+        "type": "debug",
+        "z": "36b8d6bd1b080c47",
+        "g": "4e50a22afa0d1c89",
+        "name": "Données invalides",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 390,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "3d4498d2b72165a1",
+        "type": "mysql",
+        "z": "36b8d6bd1b080c47",
+        "g": "c18e9a643a6b78de",
+        "mydb": "d593c8c950e930f9",
+        "name": "Enregistrement états ventilateurs",
+        "x": 880,
+        "y": 760,
+        "wires": [
+            [
+                "139dbe302c092e0c"
+            ]
+        ]
+    },
+    {
+        "id": "139dbe302c092e0c",
+        "type": "debug",
+        "z": "36b8d6bd1b080c47",
+        "g": "c18e9a643a6b78de",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1240,
+        "y": 760,
+        "wires": []
+    },
+    {
+        "id": "f5e44dbbd866f6b4",
+        "type": "inject",
+        "z": "36b8d6bd1b080c47",
+        "g": "4e50a22afa0d1c89",
+        "name": "Test mesure invalide",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "smart_environment/room1/sensors",
+        "payload": "{\"temperature\":25,\"humidity\":150,\"co2\":500}",
+        "payloadType": "json",
+        "x": 130,
+        "y": 160,
+        "wires": [
+            [
+                "e4d9b952b9ea1d82"
+            ]
+        ]
+    },
+    {
+        "id": "af4eebd423049810",
+        "type": "inject",
+        "z": "36b8d6bd1b080c47",
+        "g": "a633e5807f9dd3b7",
+        "name": "Actualiser statistiques",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 940,
+        "wires": [
+            [
+                "0fd13c1d40441088"
+            ]
+        ]
+    },
+    {
+        "id": "1705b09536437286",
+        "type": "mysql",
+        "z": "36b8d6bd1b080c47",
+        "g": "a633e5807f9dd3b7",
+        "mydb": "3c3c97846ccef598",
+        "name": "Statistique MySQL",
+        "x": 690,
+        "y": 1000,
+        "wires": [
+            [
+                "8afd71c1003ba8da"
+            ]
+        ]
+    },
+    {
+        "id": "0fd13c1d40441088",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "a633e5807f9dd3b7",
+        "name": "Requête Statistiques",
+        "func": "\nlet periode = msg.payload || \"tout\";\n\nlet filtre = \"\";\n\nif (periode === \"heure\") {\n    filtre = \"WHERE created_at >= NOW() - INTERVAL 1 HOUR\";\n} else if (periode === \"jour\") {\n    filtre = \"WHERE created_at >= NOW() - INTERVAL 1 DAY\";\n}\n\nmsg.topic = `\nSELECT\n    CASE\n        WHEN room IN ('room1', 'salle1') THEN 'Salle 1'\n        WHEN room IN ('room2', 'salle2') THEN 'Salle 2'\n        WHEN room IN ('room3', 'salle3') THEN 'Salle 3'\n    END AS room,\n    ROUND(AVG(co2), 2) AS Moyenne_CO2,\n    MAX(co2) AS Maximum_CO2,\n    MIN(co2) AS Minimum_CO2\nFROM measures\n${filtre}\n${filtre ? \"AND\" : \"WHERE\"} room IN ('room1', 'room2', 'room3', 'salle1', 'salle2', 'salle3')\nGROUP BY\n    CASE\n        WHEN room IN ('room1', 'salle1') THEN 'Salle 1'\n        WHEN room IN ('room2', 'salle2') THEN 'Salle 2'\n        WHEN room IN ('room3', 'salle3') THEN 'Salle 3'\n    END\nORDER BY room\n`;\n\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 1000,
+        "wires": [
+            [
+                "1705b09536437286"
+            ]
+        ]
+    },
+    {
+        "id": "8afd71c1003ba8da",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "a633e5807f9dd3b7",
+        "name": "Traitement Statistiques",
+        "func": "\nlet rows = msg.payload;\n\nlet nomsSalles = {\n    room1: \"Salle 1\",\n    room2: \"Salle 2\",\n    room3: \"Salle 3\",\n    salle1: \"Salle 1\",\n    salle2: \"Salle 2\",\n    salle3: \"Salle 3\"\n};\n\nlet table = {\n    payload: rows.map(row => ({\n        room: nomsSalles[row.room] || row.room,\n        moyenne: row.Moyenne_CO2,\n        maximum: row.Maximum_CO2,\n        minimum: row.Minimum_CO2\n    }))\n};\n\nlet chart = [{ payload: [] }].concat(\n    rows.map(row => ({\n        topic: nomsSalles[row.room] || row.room,\n        payload: row.Moyenne_CO2\n    }))\n);\n\nreturn [table, chart];\n",
+        "outputs": 2,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 980,
+        "y": 1000,
+        "wires": [
+            [
+                "2b8974b2208116e2"
+            ],
+            [
+                "87e5aacb54b56b83"
+            ]
+        ]
+    },
+    {
+        "id": "2b8974b2208116e2",
+        "type": "ui-table",
+        "z": "36b8d6bd1b080c47",
+        "g": "a633e5807f9dd3b7",
+        "group": "a3a71ae8b362df65",
+        "name": "Tableau Comparatif CO2",
+        "label": "Comparaison du CO2 par salle",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "maxrows": 0,
+        "passthru": false,
+        "autocols": true,
+        "showSearch": true,
+        "deselect": true,
+        "selectionType": "none",
+        "columns": [],
+        "mobileBreakpoint": "sm",
+        "mobileBreakpointType": "defaults",
+        "action": "replace",
+        "className": "",
+        "x": 1310,
+        "y": 940,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "87e5aacb54b56b83",
+        "type": "ui-chart",
+        "z": "36b8d6bd1b080c47",
+        "g": "a633e5807f9dd3b7",
+        "group": "a3a71ae8b362df65",
+        "name": "Graphique Comparatif CO2",
+        "label": "Moyenne CO2 par salle",
+        "order": 3,
+        "chartType": "bar",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "salle",
+        "xAxisProperty": "topic",
+        "xAxisPropertyType": "msg",
+        "xAxisType": "category",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "CO2 moyen (ppm)",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "0",
+        "ymax": "2000",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#ffffff"
+        ],
+        "textColorDefault": false,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": 6,
+        "height": 8,
+        "className": "",
+        "interpolation": "linear",
+        "x": 1320,
+        "y": 1020,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b35f88615721de40",
+        "type": "ui-dropdown",
+        "z": "36b8d6bd1b080c47",
+        "g": "a633e5807f9dd3b7",
+        "group": "a3a71ae8b362df65",
+        "name": "Choix période",
+        "label": "Période",
+        "tooltip": "",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "multiple": false,
+        "chips": false,
+        "clearable": false,
+        "options": [
+            {
+                "label": "Toutes les données",
+                "value": "tout",
+                "type": "str"
+            },
+            {
+                "label": "Derniére heure",
+                "value": "heure",
+                "type": "str"
+            },
+            {
+                "label": "Derniére 24 heure",
+                "value": "jour",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "topic",
+        "topicType": "msg",
+        "className": "",
+        "typeIsComboBox": true,
+        "msgTrigger": "onChange",
+        "x": 160,
+        "y": 1040,
+        "wires": [
+            [
+                "0fd13c1d40441088"
+            ]
+        ]
+    },
+    {
+        "id": "7ea269e7dae071e6",
+        "type": "ui-number-input",
+        "z": "36b8d6bd1b080c47",
+        "g": "4415db5d6be6013e",
+        "group": "0d34b9d77a7ab086",
+        "name": "Seuil Attention",
+        "label": "Seuil Attention",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "topic": "attention",
+        "topicType": "str",
+        "min": 0,
+        "max": "2000",
+        "step": "50",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "spinner": "default",
+        "x": 180,
+        "y": 1160,
+        "wires": [
+            [
+                "7f8807a6d920e86e"
+            ]
+        ]
+    },
+    {
+        "id": "a2e03df165e9f83a",
+        "type": "ui-number-input",
+        "z": "36b8d6bd1b080c47",
+        "g": "4415db5d6be6013e",
+        "group": "0d34b9d77a7ab086",
+        "name": "Seuil Critique",
+        "label": "Seuil Critique",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "topic": "critique",
+        "topicType": "str",
+        "min": 0,
+        "max": "2000",
+        "step": "50",
+        "tooltip": "",
+        "delay": 300,
+        "passthru": true,
+        "sendOnDelay": false,
+        "sendOnBlur": true,
+        "sendOnEnter": true,
+        "className": "",
+        "clearable": false,
+        "icon": "",
+        "iconPosition": "left",
+        "iconInnerPosition": "inside",
+        "spinner": "default",
+        "x": 190,
+        "y": 1240,
+        "wires": [
+            [
+                "7f8807a6d920e86e"
+            ]
+        ]
+    },
+    {
+        "id": "7f8807a6d920e86e",
+        "type": "function",
+        "z": "36b8d6bd1b080c47",
+        "g": "4415db5d6be6013e",
+        "name": "Enregistrer les seuils",
+        "func": "let attention = flow.get(\"seuil_attention\") || 800;\nlet critical = flow.get(\"seuil_critique\") || 1000;\n\nif (msg.topic === \"attention\") {\n    attention = Number(msg.payload);\n}\n\nif (msg.topic === \"critique\") {\n    critical = Number(msg.payload);\n}\n\nif (attention >= critical || attention < 0 || critical < 0) {\n    node.warn(\"Seuils invalides\");\n    return null;\n}\n\nflow.set(\"seuil_attention\", attention);\nflow.set(\"seuil_critique\", critical);\n\nmsg.topic = \"smart_environment/config/thresholds\";\nmsg.payload = {\n    attention: attention,\n    critical: critical\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 1200,
+        "wires": [
+            [
+                "88efd4e03af8628a",
+                "b620a85b21fa4cc7"
+            ]
+        ]
+    },
+    {
+        "id": "88efd4e03af8628a",
+        "type": "debug",
+        "z": "36b8d6bd1b080c47",
+        "g": "4415db5d6be6013e",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 860,
+        "y": 1240,
+        "wires": []
+    },
+    {
+        "id": "b2d6b3187511e961",
+        "type": "mqtt out",
+        "z": "36b8d6bd1b080c47",
+        "g": "4415db5d6be6013e",
+        "name": "",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "92c3e9a7fbcdd3c3",
+        "x": 470,
+        "y": 1360,
+        "wires": []
+    },
+    {
+        "id": "cd255348b779ce06",
+        "type": "ui-template",
+        "z": "36b8d6bd1b080c47",
+        "g": "4415db5d6be6013e",
+        "group": "0d34b9d77a7ab086",
+        "page": "",
+        "ui": "",
+        "name": "Commandes manuelles",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "\n<template>\n  <div style=\"padding:10px\">\n    <h3>Commandes manuelles des ventilateurs</h3>\n\n    <div v-for=\"room in ['salle1','salle2','salle3']\"\n         :key=\"room\"\n         style=\"margin-bottom:20px\">\n\n      <h3>{{ room.replace('salle','Salle ') }}</h3>\n\n      <button\n        @click=\"send({topic:'smart_environment/'+room+'/actuators/manual', payload:{fan:'ON'}})\"\n        style=\"background:#2e9d50;color:white;padding:12px;margin:5px;border:0;border-radius:6px\">\n        Fan ON\n      </button>\n\n      <button\n        @click=\"send({topic:'smart_environment/'+room+'/actuators/manual', payload:{fan:'OFF'}})\"\n        style=\"background:#d94343;color:white;padding:12px;margin:5px;border:0;border-radius:6px\">\n        Fan OFF\n      </button>\n\n    </div>\n  </div>\n</template>\n",
+        "noerr": 0,
+        "storeOutMessages": true,
+        "passthru": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 250,
+        "y": 1360,
+        "wires": [
+            [
+                "b2d6b3187511e961"
+            ]
+        ]
+    },
+    {
+        "id": "b620a85b21fa4cc7",
+        "type": "mqtt out",
+        "z": "36b8d6bd1b080c47",
+        "g": "4415db5d6be6013e",
+        "name": "",
+        "topic": "",
+        "qos": "0",
+        "retain": "false",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "92c3e9a7fbcdd3c3",
+        "x": 850,
+        "y": 1160,
+        "wires": []
+    }
+]
