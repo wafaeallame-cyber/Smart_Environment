@@ -16,6 +16,8 @@ Smart Environment est un système de surveillance et de régulation environnemen
 
 Le système permet de :
 
+
+
 \- Mesurer la température, l'humidité et le CO2.
 
 \- Surveiller l'état de chaque salle.
@@ -200,6 +202,8 @@ Vérifier les paramètres de connexion :
 
 \*\*MQTT\*\*
 
+
+
 \- Broker : `mosquitto`
 
 \- Port : `1883`
@@ -211,6 +215,8 @@ Vérifier les paramètres de connexion :
 
 
 \*\*MySQL\*\*
+
+
 
 \- Host : `mysql`
 
@@ -289,6 +295,4 @@ Le rapport détaillé est disponible dans :
 
 
 `Rapport\_Smart\_Environment.pdf`
-
-
 
