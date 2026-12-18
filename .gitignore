@@ -16,3 +16,4 @@ dashboard/settings.js
 dashboard/*.safe
 dashboard/*.safe*
 dashboard/*.before-secret-change
+dashboard/flows_before_cleanup.json

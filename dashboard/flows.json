@@ -368,22 +368,6 @@
         "charset": "UTF8"
     },
     {
-        "id": "52166a8c13c3c0cf",
-        "type": "ui-group",
-        "name": "Group Name",
-        "page": "",
-        "width": 6,
-        "height": 1,
-        "order": -1,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default",
-        "keepLoaded": false,
-        "tab": ""
-    },
-    {
         "id": "56f24494eb0e244f",
         "type": "ui-group",
         "name": "Historique des mesures",
@@ -391,22 +375,6 @@
         "width": 6,
         "height": 1,
         "order": 2,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default",
-        "keepLoaded": false,
-        "tab": ""
-    },
-    {
-        "id": "80896beb6be30575",
-        "type": "ui-group",
-        "name": "Historique des mesures",
-        "page": "",
-        "width": 6,
-        "height": 1,
-        "order": -1,
         "showTitle": true,
         "className": "",
         "visible": "true",
@@ -436,22 +404,6 @@
         "charset": "UTF8"
     },
     {
-        "id": "d596370c4de8379c",
-        "type": "ui-group",
-        "name": "Group 5",
-        "page": "",
-        "width": 6,
-        "height": 1,
-        "order": 1,
-        "showTitle": true,
-        "className": "",
-        "visible": "true",
-        "disabled": "false",
-        "groupType": "default",
-        "keepLoaded": false,
-        "tab": ""
-    },
-    {
         "id": "ac4d17a7f911a810",
         "type": "ui-group",
         "name": "Historique des alertes",
@@ -466,17 +418,6 @@
         "groupType": "default",
         "keepLoaded": false,
         "tab": ""
-    },
-    {
-        "id": "d14b9d699e9025a3",
-        "type": "ui-spacer",
-        "group": "80896beb6be30575",
-        "name": "spacer",
-        "tooltip": "",
-        "order": 2,
-        "width": 1,
-        "height": 1,
-        "className": ""
     },
     {
         "id": "2c292f3be918a561",
