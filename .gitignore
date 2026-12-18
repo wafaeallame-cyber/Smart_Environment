@@ -13,4 +13,6 @@ dashboard/flows.recovery.json
 dashboard/flows_before_fix.json
 dashboard/flows_current_backup.json
 dashboard/settings.js
-dashboard/settings.js
+dashboard/*.safe
+dashboard/*.safe*
+dashboard/*.before-secret-change

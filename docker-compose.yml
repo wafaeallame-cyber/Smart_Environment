@@ -49,6 +49,7 @@ services:
       - "3306:3306"
     volumes:
       - mysql_data:/var/lib/mysql
+      - ./mysql_backup.sql:/docker-entrypoint-initdb.d/01-backup.sql:ro
     restart: unless-stopped
 
   nodered:
@@ -58,6 +59,7 @@ services:
       - "1880:1880"
     volumes:
       - ./dashboard:/data
+    command: sh -c "cd /data && npm install --omit=dev && npm start -- --userDir /data"
     depends_on:
       - mosquitto
       - mysql
