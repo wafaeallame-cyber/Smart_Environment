@@ -1,6 +1,4 @@
-﻿.env
-mosquitto/password.txt
-dashboard/flows_cred.json
+.env
 dashboard/.config*.json
 dashboard/node_modules/
 dashboard/.npm/
@@ -12,7 +10,6 @@ dashboard/flows.backup.json
 dashboard/flows.recovery.json
 dashboard/flows_before_fix.json
 dashboard/flows_current_backup.json
-dashboard/settings.js
 dashboard/*.safe
 dashboard/*.safe*
 dashboard/*.before-secret-change

@@ -14,7 +14,7 @@ services:
     container_name: smart_devices
     command: python sensor.py
     environment:
-      - MQTT_PASSWORD=${MQTT_PASSWORD}
+      - MQTT_PASSWORD=${MQTT_PASSWORD:-smart1234}
     depends_on:
       - mosquitto
     restart: unless-stopped
@@ -24,7 +24,7 @@ services:
     container_name: smart_actuator
     command: python actuator.py
     environment:
-      - MQTT_PASSWORD=${MQTT_PASSWORD}
+      - MQTT_PASSWORD=${MQTT_PASSWORD:-smart1234}
     depends_on:
       - mosquitto
     restart: unless-stopped
@@ -34,7 +34,7 @@ services:
     container_name: smart_controller
     command: python controller.py
     environment:
-      - MQTT_PASSWORD=${MQTT_PASSWORD}
+      - MQTT_PASSWORD=${MQTT_PASSWORD:-smart1234}
     depends_on:
       - mosquitto
     restart: unless-stopped
@@ -43,7 +43,7 @@ services:
     image: mysql:8
     container_name: smart_mysql
     environment:
-      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD}
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD:-root1234}
       - MYSQL_DATABASE=smart_env
     ports:
       - "3306:3306"
@@ -53,10 +53,13 @@ services:
     restart: unless-stopped
 
   nodered:
-    image: nodered/node-red:latest
+    build: { context: ., dockerfile: Dockerfile.nodered }
     container_name: smart_nodered
     ports:
       - "1880:1880"
+    environment:
+      - MQTT_PASSWORD=${MQTT_PASSWORD:-smart1234}
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD:-root1234}
     volumes:
       - ./dashboard:/data
     command: sh -c "cd /data && npm install --omit=dev && npm start -- --userDir /data"
@@ -67,3 +70,5 @@ services:
 
 volumes:
   mysql_data:
+
+
